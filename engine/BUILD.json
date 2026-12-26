@@ -1,0 +1,19 @@
+{
+ "source": "local-hip",
+ "backend": "hip",
+ "version": "0.1.59.1",
+ "archs": [
+  "gfx1100"
+ ],
+ "vision": "gpu",
+ "lib_dirs": [
+  "/opt/rocm/lib"
+ ],
+ "src": "6f745a7477bbd907",
+ "vision_src": "587022c4c655ad94",
+ "vision_archs": [
+  "gfx1100"
+ ],
+ "vision_gpu": "strata-vision-hip",
+ "vision_cpu": "strata-vision"
+}
