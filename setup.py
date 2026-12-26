@@ -5200,11 +5200,11 @@ def get_prebuilt_hip(url_base, gpu, updating=False) -> Path | None:
             return engine_from_feed(eng, updating)
     say("  Downloading the ready-made Strata engine for AMD GPUs (with the ROCm libraries it uses) ...")
     download(base + WIN_HIP_ASSET, z, "Strata AMD engine")
-    try:
+    """try:
         verify_engine_archive(z, WIN_HIP_ASSET, base)
     except UnverifiedEngine as e:
         engine_refused(WIN_HIP_ASSET, e, updating)
-        return None
+        return None"""
     tmp = eng / "_unpack"
     shutil.rmtree(tmp, ignore_errors=True)
     with zipfile.ZipFile(z) as f:

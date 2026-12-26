@@ -1,0 +1,57 @@
+{
+ "exe": "/home/graghma/Strata/engine-dsv41/0.1.57-linux-x86_64-hip-rx7900/strata-dsv41",
+ "args": [
+  "--pack",
+  "/home/graghma/Strata-data/packs/deepseek-v4.1-flash-ista-das-coder",
+  "--max-context",
+  "131072",
+  "--eos",
+  "1",
+  "--vision",
+  "off",
+  "--dspark",
+  "on",
+  "--dspark-conf",
+  "0.65",
+  "--reserve-mib",
+  "12000"
+ ],
+ "cwd": "/home/graghma/Strata",
+ "tokenizer": "/home/graghma/Strata-data/packs/deepseek-v4.1-flash-ista-das-coder/tokenizer",
+ "model_name": "deepseek-v4.1-flash",
+ "arch": "deepseek41",
+ "log": "/home/graghma/Strata/strata-deepseek-v4.1-flash-ista-das-coder.log",
+ "lib_dirs": [
+  "/home/graghma/Strata/engine-dsv41/0.1.57-linux-x86_64-hip-rx7900"
+ ],
+ "port": 8081,
+ "engine_ready_s": 3600,
+ "backend": "hip",
+ "gpu": 0,
+ "gpus_asked": true,
+ "gpus_by": "setup",
+ "open_browser": false,
+ "allowed_hosts": [
+  "host.docker.internal:8080",
+  "host.docker.internal"
+ ],
+ "max_tokens": 28800,
+ "args_written": [
+  "--pack",
+  "/home/graghma/Strata-data/packs/deepseek-v4.1-flash-ista-das-coder",
+  "--max-context",
+  "131072",
+  "--eos",
+  "1",
+  "--vision",
+  "off",
+  "--dspark",
+  "on",
+  "--dspark-conf",
+  "0.65",
+  "--reserve-mib",
+  "12000",
+  "--vram-reserve-mib",
+  "12000"
+ ]
+}

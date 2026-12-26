@@ -95,3 +95,11 @@ node_modules/
 /build-spark/
 /build-vision-spark/
 /.venv-build/
+
+#Ignore backup and built/generated files
+/.git.bak
+/.github.bak
+/bench/results
+/engine-dsv41
+/packaging
+/third_party/ggml

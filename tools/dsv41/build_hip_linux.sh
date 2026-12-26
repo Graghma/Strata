@@ -8,7 +8,7 @@
 # or gfx1151), and glibc matching the box.  The engine has no RPATH: run with the ROCm lib dir on LD_LIBRARY_PATH.
 set -e
 SRC="$(cd "$(dirname "$0")/../.." && pwd)"
-ARCH="${STRATA_HIP_ARCHS:-gfx1151}"
+ARCH="${STRATA_HIP_ARCHS:-gfx1100}"
 R="${ROCM_ROOT:-/opt/rocm}"
 B="${BUILD_DIR:-$SRC/build-dsv41-hip}"
 J="${JOBS:-$(nproc)}"
